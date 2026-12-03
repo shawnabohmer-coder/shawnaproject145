@@ -1,7 +1,7 @@
 * {background-color: lightpink;
 color: darkslategrey;
 font-family: Georgia, 'Times New Roman', Times, serif;
-@media (max-width:600px) { background-color: rgb(236, 125, 255);
+@media (max-width:767px) { background-color: rgb(236, 125, 255);
 }
 }
 
@@ -18,7 +18,7 @@ background-color: white;
 padding: 10px;
 border-width: 4px;
 margin: 10px;
-@media (max-width:600px) { background-color: rgb(180, 227, 254);
+@media (max-width:767px) { background-color: rgb(180, 227, 254);
 }
 
 }
@@ -29,7 +29,7 @@ border-radius: 25px;
 background-color: white;
 padding: 5px;
 border-width: 4px;
-@media (max-width:600px) { background-color: rgb(180, 227, 254);
+@media (max-width:767px) { background-color: rgb(180, 227, 254);
 }
 
 }
