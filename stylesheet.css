@@ -1,0 +1,85 @@
+* {background-color: lightpink;
+color: darkslategrey;
+font-family: Georgia, 'Times New Roman', Times, serif;
+@media (max-width:600px) { background-color: rgb(236, 125, 255);
+}
+}
+
+p { font-size: 15px;
+    font-weight:bold;
+    margin: 20px;
+}
+
+
+h1 { display: inline-block; 
+border-style: dotted;
+border-radius: 25px;
+background-color: white;
+padding: 10px;
+border-width: 4px;
+margin: 10px;
+@media (max-width:600px) { background-color: rgb(180, 227, 254);
+}
+
+}
+
+h2 {
+border-style: dotted;
+border-radius: 25px;
+background-color: white;
+padding: 5px;
+border-width: 4px;
+@media (max-width:600px) { background-color: rgb(180, 227, 254);
+}
+
+}
+
+a { display:inline-block;
+    margin-left: 10px;
+}
+
+img { width: 30%;
+    height: auto;
+margin: 10px;
+border-style: solid;
+border-width: 2px;
+
+}
+
+#print { width: 15%;
+    height: auto;
+
+}
+
+#image { width: 40%;
+height: auto;
+margin: 50px;
+margin-right: 20px;
+margin-top: 10px;
+margin bottom: 10px;
+display: inline-block;
+}
+
+.form
+
+{padding: 5px;
+    background-color: white;
+p { background-color: white;}
+table {background-color: azure;}
+th {background-color: white;}
+td {background-color: white;}
+lable {background-color: white;}
+border-style: solid;
+border-width: 2px;
+padding: 10x;
+}
+
+.zodiacquiz  { background-color: white;
+    border-style: dotted;
+    padding: 30px;
+border-radius: 20px;
+margin: 20px;
+p{ background-color: white;}
+h3 {background-color: white;}
+
+}
